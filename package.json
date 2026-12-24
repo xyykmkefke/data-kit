@@ -1,0 +1,20 @@
+{
+  "name": "data-kit",
+  "version": "0.1.0",
+  "description": "多仓数据层共享纯函数单一真源（日期校验 / 原子写 / window 解析），含副本同步与 sha256 一致性门禁。",
+  "type": "module",
+  "exports": {
+    ".": "./data-kit.mjs",
+    "./data-kit": "./data-kit.mjs"
+  },
+  "files": [
+    "data-kit.mjs",
+    "sync.mjs",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node --check data-kit.mjs && node --check sync.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT"
+}
